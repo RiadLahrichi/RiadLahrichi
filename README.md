@@ -2,7 +2,7 @@
 
 Computer Science graduate (Big Data Analytics, Al Akhawayn University, Dec 2026) based in Casablanca. I build data pipelines, machine learning models, and security analytics tools.
 
-- **Recent work:** Deployed a real-time anomaly detection layer on AUI's Elastic SIEM (live since Dec 2026) and led a team of six building a multi-platform data pipeline and LangGraph agent at JobiStart.
+- **Recent work:** Deployed a real-time anomaly detection layer on AUI's Elastic SIEM  and led a team of six building a multi-platform data pipeline and LangGraph agent at JobiStart.
 - **Core stack:** Python, SQL, PySpark, PostgreSQL, scikit-learn, Elastic Stack, Docker, GitLab CI/CD.
 
 **Selected public projects**
